@@ -2,7 +2,7 @@
 
 ### Statistician
 
-- 🔭 I'm currently working on **a Time Series Analysis and coding in R **
+- 🔭 I'm currently working on **a tabular data **
 
 - 🌱 I'm currently learning **Data Science, Machine Learning, Image Processing**
 
