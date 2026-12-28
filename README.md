@@ -4,7 +4,7 @@
 
 - 🔭 I'm currently working on **a tabular data **
 
-- 🌱 I'm currently learning **Data Science, Machine Learning, Image Processing**
+- 🌱 I'm currently learning **Data Science, Machine Learning**
 
 - 👯 I'm looking to collaborate on **Data Science project**
 
